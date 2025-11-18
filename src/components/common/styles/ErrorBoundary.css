@@ -1,0 +1,21 @@
+.error-boundary-fallback {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  background-color: var(--light-color);
+  color: var(--dark-color);
+  padding: var(--spacing-large);
+}
+
+.error-boundary-fallback h2 {
+  color: #e74c3c; /* Red for error */
+  margin-bottom: var(--spacing-medium);
+}
+
+.error-boundary-fallback p {
+  font-size: var(--font-size-large);
+  max-width: 600px;
+}

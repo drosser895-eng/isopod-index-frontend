@@ -1,0 +1,62 @@
+.species-detail-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--spacing-large);
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.species-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: var(--spacing-large);
+}
+
+.species-name {
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-small);
+}
+
+.species-common-name {
+  font-style: italic;
+  color: var(--dark-color);
+  margin-bottom: var(--spacing-medium);
+}
+
+.species-description {
+  line-height: 1.6;
+  margin-bottom: var(--spacing-large);
+}
+
+.care-info,
+.breeding-info,
+.morphs-info {
+  margin-top: var(--spacing-large);
+  padding-top: var(--spacing-medium);
+  border-top: 1px solid var(--accent-color);
+}
+
+.care-info h3,
+.breeding-info h3,
+.morphs-info h3 {
+  color: var(--secondary-color);
+  margin-bottom: var(--spacing-medium);
+}
+
+.care-info ul,
+.morphs-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.care-info li,
+.morphs-info li {
+  margin-bottom: var(--spacing-small);
+}
+
+.care-info strong,
+.morphs-info strong {
+  color: var(--dark-color);
+}

@@ -1,0 +1,38 @@
+.tooltip-container {
+  position: relative;
+  display: inline-block; /* Allows the container to wrap its children */
+}
+
+.tooltip-content {
+  position: absolute;
+  background-color: var(--dark-color);
+  color: var(--light-color);
+  padding: var(--spacing-small) var(--spacing-medium);
+  border-radius: 4px;
+  font-size: var(--font-size-small);
+  white-space: nowrap; /* Prevent text from wrapping */
+  z-index: 100;
+  bottom: 125%; /* Position above the element */
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none; /* Allow clicks to pass through */
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.tooltip-container:hover .tooltip-content,
+.tooltip-container:focus-within .tooltip-content {
+  opacity: 1;
+}
+
+/* Optional: Add a small arrow to the tooltip */
+.tooltip-content::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: var(--dark-color) transparent transparent transparent;
+}

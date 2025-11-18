@@ -1,0 +1,31 @@
+.card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: var(--spacing-medium);
+}
+
+.card-title {
+  font-size: var(--font-size-large);
+  margin: 0 0 var(--spacing-small) 0;
+}
+
+.card-description {
+  font-size: var(--font-size-medium);
+  color: var(--dark-color);
+}

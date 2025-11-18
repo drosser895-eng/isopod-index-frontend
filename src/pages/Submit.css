@@ -1,0 +1,31 @@
+.submit-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--spacing-large);
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.submit-page h2 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-medium);
+}
+
+.submit-page p {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+  color: var(--dark-color);
+}
+
+.submission-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-medium);
+}
+
+.submission-form button {
+  margin-top: var(--spacing-large);
+  align-self: center;
+}

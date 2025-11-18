@@ -1,0 +1,11 @@
+# .github/config.yml
+# Configuration for GitHub's issue template chooser.
+
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/YOUR_USERNAME/isopod-index-frontend/discussions
+    about: Ask questions and get answers from the community.
+  - name: Report a security vulnerability
+    url: https://github.com/YOUR_USERNAME/isopod-index-frontend/security/policy
+    about: Learn how to disclose a security vulnerability responsibly.
