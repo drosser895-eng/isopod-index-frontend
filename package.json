@@ -26,6 +26,6 @@
     "eslint-plugin-react-refresh": "^0.4.3",
     "typescript": "^5.0.2",
     "vite": "^4.4.5",
-    "rollup-plugin-visualizer": "^5.9.2"
+    "rollup-plugin-visualizer": "^6.0.5"
   }
 }
