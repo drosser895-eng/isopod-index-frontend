@@ -1,0 +1,30 @@
+# .github/workflows/ci.yml
+# This workflow will install dependencies, run tests, lint, and build the project.
+
+name: CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v3
+      - name: Use Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18.x'
+          cache: 'npm'
+      - name: Install dependencies
+        run: npm install
+      - name: Run lint
+        run: npm run lint
+      - name: Run tests
+        run: npm test # This step will be fully functional once Terminal 3 completes all tests
+      - name: Build project
+        run: npm run build

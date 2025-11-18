@@ -1,0 +1,25 @@
+# CODEOWNERS
+# This file specifies the individuals or teams that are responsible for code in a repository.
+
+# Frontend team (Terminal 1)
+/src/components/ @Terminal1
+/src/pages/ @Terminal1
+/src/router/ @Terminal1
+/src/styles/ @Terminal1
+/src/App.tsx @Terminal1
+/src/index.css @Terminal1
+/src/main.tsx @Terminal1
+/src/types/ @Terminal1
+
+# Backend & Data Integration (Terminal 2) - Placeholder for future backend files
+# /src/api/ @Terminal2
+# /src/utils/firebase/ @Terminal2
+
+# Specific Feature Implementation (Terminal 3) - Placeholder for specific feature files
+# /src/features/catalog/ @Terminal3
+# /src/features/submit/ @Terminal3
+
+# UI/UX Refinement & Testing (Terminal 4) - Placeholder for styling and testing files
+# /src/styles/themes/ @Terminal4
+# /src/**/*.test.tsx @Terminal4
+# /src/**/*.test.ts @Terminal4

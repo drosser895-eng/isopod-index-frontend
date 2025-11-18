@@ -1,0 +1,11 @@
+# .github/dependabot.yml
+# Configuration for Dependabot to automate dependency updates.
+
+version: 2
+updates:
+  - package-ecosystem: "npm" # Look for npm dependencies
+    directory: "/" # Location of package.json
+    schedule:
+      interval: "daily" # Check for updates daily
+    open-pull-requests-limit: 10 # Limit to 10 open PRs for dependency updates
+    # You can add more configurations here, e.g., reviewers, labels, etc.

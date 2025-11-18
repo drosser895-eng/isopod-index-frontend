@@ -1,0 +1,54 @@
+# .github/stale.yml
+# Configuration for the ProBot Stale app.
+# This app automatically closes stale issues and pull requests.
+
+# Number of days of inactivity before an issue or pull request becomes stale
+daysUntilStale: 60
+
+# Number of days of inactivity before a stale issue or pull request is closed
+daysUntilClose: 7
+
+# Issues or pull requests with these labels will never be considered stale
+exemptLabels:
+  - "pinned"
+  - "security"
+  - "bug" # Bugs should ideally not be closed automatically
+  - "enhancement" # Enhancements might take longer to implement
+
+# Label to apply when an issue or pull request becomes stale
+staleLabel: "stale"
+
+# Comment to post when an issue becomes stale.
+# Set to `false` to disable.
+markComment: >
+  This issue has been automatically marked as stale because it has not had
+  recent activity. It will be closed if no further activity occurs.
+  Thank you for your contributions.
+
+# Comment to post when a stale issue is closed.
+# Set to `false` to disable.
+closeComment: >
+  This stale issue has been closed because it has not had recent activity.
+  Feel free to reopen if you still consider this relevant.
+
+# Comment to post when a stale pull request is closed.
+# Set to `false` to disable.
+pullRequestCloseComment: >
+  This stale pull request has been closed because it has not had recent activity.
+  Feel free to reopen if you still consider this relevant.
+
+# Only issues or pull requests with these labels are checked for staleness.
+# If `onlyLabels` is set, `exemptLabels` is ignored.
+# onlyLabels:
+#   - "help wanted"
+#   - "good first issue"
+
+# Perform operations only for issues or pull requests that have at least one of these labels.
+# If `onlyLabels` is set, `exemptLabels` is ignored.
+# onlyLabels:
+#   - "needs-triage"
+
+# Limit to only `issues` or `pulls`
+# operations:
+#   - "issues"
+#   - "pulls"
